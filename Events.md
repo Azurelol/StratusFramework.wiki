@@ -1,4 +1,4 @@
-[Code Example](https://github.com/Azurelol/StratusFramework/blob/master/StratusFramework/Assets/Stratus/Core/Examples/EventsSample.cs)
+# Description
 
 Events are messages that inform one to many subscribers that an "event" has taken place. Some examples of such events would be:
 
@@ -9,11 +9,14 @@ Events are messages that inform one to many subscribers that an "event" has take
 
 All events in the framework are objects, and are defined by deriving from a base Stratus.Event class. Since an event is an object it can contain as many fields/properties as you need in order to describe it.
 
-
+# Usage
 
 Users can take two different actions with events:
 * Dispatch: An event is dispatched onto a target GameObject, or to the Scene.
 * Connect: A Monobehaviour can connect to an event in order to listen to it. It must provide a callback function which will be invoked when the event is received by the GameObject.
+
+[Code Example](https://github.com/Azurelol/StratusFramework/blob/master/StratusFramework/Assets/Stratus/Core/Examples/EventsSample.cs)
+
 
 
 
