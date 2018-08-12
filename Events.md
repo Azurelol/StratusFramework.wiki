@@ -7,7 +7,7 @@ Events are messages that inform one to many subscribers that an "event" has take
 * A given amount of time has passed.
 * The player has chosen to go back to the main menu.
 
-All events in the framework are objects, and are defined by deriving from a base Stratus.Event class. Since an event is an object it can contain as many fields/properties as you need in order to describe it.
+All events in the framework are objects, and are defined by deriving from the Stratus.Event class. Since an event is an object it can contain as many fields/properties as you need in order to describe it.
 
 # Usage
 
