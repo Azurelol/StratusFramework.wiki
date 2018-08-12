@@ -11,6 +11,15 @@ All events in the framework are objects, and are defined by deriving from the St
 
 # Usage
 
+An event is defined by deriving from the Stratus.Event class:
+
+`public class SampleEvent : Stratus.Event`
+`{`
+  `public int number;`
+  `public Vector2 vector2;`
+  `public bool boolean;`
+`}`
+
 Users can take two different actions with events:
 * Dispatch: An event is dispatched onto a target GameObject, or to the Scene.
 * Connect: A Monobehaviour can connect to an event in order to listen to it. It must provide a callback function which will be invoked when the event is received by the GameObject.
