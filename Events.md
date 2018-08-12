@@ -1,1 +1,15 @@
-This is an example of how events work.
+Events are messages that inform one to many subscribers that an "event" has taken place. Some examples of such events would be:
+
+* A player reaching an area for the first time.
+* An agent has decided to engage a target.
+* A given amount of time has passed.
+* The player has chosen to go back to the main menu.
+
+All events in the framework are objects, and are defined by deriving from a base Stratus.Event class. Since an event is an object it can contain as many fields/properties as you need in order to describe it.
+
+Users can take two different actions with events:
+* Dispatch: An event is dispatched onto a target GameObject, or to the Scene.
+* Connect: A Monobehaviour can connect to an event in order to listen to it. It must provide a callback function which will be invoked when the event is received by the GameObject.
+
+
+
